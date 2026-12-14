@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GlowCase</title>
+<meta name="description" content="GlowCase is a concept travel case with a lighted mirror, storage compartments and swap-in nail lamp or UV sterilizer modules. Class presentation project.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;0,6..96,700;1,6..96,500&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#790B13;--bg2:#5f0810;--ink:#FFF0DC;--mute:#ebd3bb;--bulb:#FFF0DC;--rose:#f3c7a6;--line:#a03a42;--display:'Bodoni Moda',Didot,'Times New Roman',serif;--body:'Instrument Sans',system-ui,sans-serif;color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.55}
+img{max-width:100%;height:auto;display:block}
+h1,h2,h3{font-family:var(--display);font-weight:500;line-height:1.08;margin:0;text-wrap:balance}
+p{margin:0;max-width:62ch}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--bulb);outline-offset:3px}
+.wrap{width:min(1120px,100% - 32px);margin-inline:auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<style>
+.nav{display:flex;justify-content:space-between;align-items:center;padding:18px 0}
+.logo{font-family:var(--display);font-size:24px;font-weight:700;letter-spacing:.02em;text-decoration:none}
+.logo span{color:var(--bulb)}
+.nav ul{display:flex;gap:22px;list-style:none;margin:0;padding:0;font-size:15px;color:var(--mute)}
+.nav a{text-decoration:none}.nav a:hover{color:var(--bulb)}
+@media (max-width:640px){.nav ul{display:none}}
+</style>
+<header class="wrap nav">
+<a class="logo" href="#top">Glow<span>Case</span></a>
+<ul><li><a href="#modules">Modules</a></li><li><a href="#looks">Looks</a></li><li><a href="#themes">Themes</a></li><li><a href="#for">Who it's for</a></li></ul>
+</header>
+
+<style>
+.hero{display:grid;grid-template-columns:1.05fr 1fr;gap:48px;align-items:center;padding:36px 0 72px}
+.hero h1{font-size:clamp(44px,7vw,92px);letter-spacing:-.02em}
+.hero h1 em{color:var(--bulb);font-style:italic}
+.hero p{margin-top:22px;color:var(--mute);font-size:19px}
+.cta{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px}
+.btn{display:inline-block;padding:14px 24px;border-radius:999px;font-weight:600;text-decoration:none;font-size:16px}
+.btn.main{background:var(--bulb);color:#790B13}
+.btn.main:hover{background:#fff9ef}
+.btn.ghost{border:1px solid var(--line);color:var(--ink)}
+.btn.ghost:hover{border-color:var(--bulb)}
+.bulbs{padding:20px;border-radius:30px;background:radial-gradient(circle,var(--bulb) 3.4px,transparent 4.2px) 0 0/26px 26px;position:relative;animation:tw 3.2s ease-in-out infinite}
+.bulbs .face{border-radius:16px;overflow:hidden;background:#f6e9ee;position:relative}
+.bulbs .face img{width:100%;aspect-ratio:4/3.1;object-fit:cover}
+.tag{position:absolute;left:12px;bottom:10px;font-size:12px;color:#5b4650;background:#fffdfaee;padding:3px 9px;border-radius:99px}
+.hero{overflow-x:clip}.stage{position:relative}.rcol{min-width:0}.price{display:flex;align-items:baseline;gap:12px;margin-top:22px}.price b{font-family:var(--body);font-size:44px;font-weight:600;color:var(--bulb);line-height:1}.price span{font-size:14px;color:var(--mute)}.ctl{display:flex;flex-wrap:wrap;gap:8px 10px;margin-top:20px;align-items:center;font-size:14px;color:var(--mute)}.ctl span{margin-right:2px}.ctl span:nth-of-type(2){margin-left:10px}.ctl button{font:inherit;font-weight:600;color:var(--ink);background:transparent;border:1px solid var(--line);padding:7px 14px;border-radius:999px;cursor:pointer}.ctl button[aria-pressed="true"]{background:var(--bulb);color:#790B13;border-color:var(--bulb)}.ctl i{width:11px;height:11px;border-radius:50%;display:inline-block;margin-right:7px;vertical-align:-1px;border:1px solid #fff8}#thread{position:absolute;left:0;top:0;width:100%;height:100%;overflow:visible;pointer-events:none;filter:drop-shadow(0 0 7px #FFF0DC)}
+@keyframes tw{0%,100%{filter:drop-shadow(0 0 10px #FFF0DC55) brightness(1)}50%{filter:drop-shadow(0 0 22px #FFF0DC99) brightness(1.15)}}
+@media (max-width:860px){.hero{grid-template-columns:1fr;gap:34px}}
+</style>
+<main id="top">
+<section class="wrap hero">
+<div>
+<h1>Dressing-room light, <em>in your bag.</em></h1>
+<p>GlowCase is a travel case with a lighted mirror, room for your makeup, skincare or grooming kit, and a bay that takes a nail lamp or a UV sterilizer. One case for everyone.</p>
+<div class="price"><b>₹4,999</b><span>Concept price</span></div>
+<div class="cta"><a class="btn main" href="#looks">Pick a look</a><a class="btn ghost" href="#modules">See the modules</a><button class="btn ghost" id="replay" type="button" style="font:inherit;font-weight:600;cursor:pointer;background:none;color:var(--ink)">Replay the pull</button></div>
+</div>
+<div class="rcol"><div class="stage" id="stage"><svg id="thread" aria-hidden="true"><path id="tp" fill="none" stroke="#FFF0DC" stroke-width="3" stroke-linecap="round"/><circle id="tk" r="7" fill="#FFF0DC"/></svg><div class="bulbs" id="pcase"><div class="face" id="gc3d"><img src="r-nail.webp" alt="Open pink GlowCase on a marble vanity with a lit mirror, makeup compartments and a nail lamp module" width="1200" height="931"><span class="tag" style="pointer-events:none">Concept model. Drag to turn it.</span></div></div></div><div class="ctl" id="ctl3d"><span>Module</span><button type="button" data-mod="nail" aria-pressed="true">Nail lamp</button><button type="button" data-mod="uvc" aria-pressed="false">UV sterilizer</button><span>Shell</span><button type="button" data-shell="rose" aria-pressed="true"><i style="background:#d9578a"></i>Rose</button><button type="button" data-shell="black" aria-pressed="false"><i style="background:#17171b"></i>Black</button><button type="button" data-shell="cream" aria-pressed="false"><i style="background:#efe6d6"></i>Cream</button><button type="button" data-act="charge" aria-pressed="false" style="margin-left:10px">Charge it</button></div></div>
+</section>
+
+<style>
+.band{border-block:1px solid var(--line);background:var(--bg2)}
+.facts{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;padding:28px 0;list-style:none;margin-block:0}
+.facts li{font-size:15px;color:var(--mute)}
+.facts b{display:block;font-family:var(--display);font-size:26px;color:var(--ink);font-weight:500}
+@media (max-width:760px){.facts{grid-template-columns:repeat(2,1fr)}}
+</style>
+<div class="band"><ul class="wrap facts">
+<li><b>3 light colours</b>Warm, cool and natural, with touch dimming</li>
+<li><b>2 modules</b>Nail lamp and UV sterilizer, swapped in</li>
+<li><b>All genders</b>Themes from Regency rose to matte black</li>
+<li><b>USB-C</b>Rechargeable, so it travels well</li>
+</ul></div>
+
+<style>
+.sec{padding:84px 0}
+.eyebrow{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--rose);margin-bottom:14px}
+.sec h2{font-size:clamp(34px,4.6vw,58px)}
+.lede{margin-top:16px;color:var(--mute)}
+.three{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:40px}
+.card{background:var(--bg2);border:1px solid var(--line);border-radius:18px;padding:26px}
+.card .n{font-family:var(--display);font-size:40px;color:var(--bulb);line-height:1}
+.card h3{font-size:24px;margin:14px 0 8px}
+.card p{color:var(--mute);font-size:16px}
+@media (max-width:800px){.three{grid-template-columns:1fr}}
+</style>
+<section class="wrap sec" id="how">
+<div class="eyebrow">How it works</div>
+<h2>Open it. Fill it. Add a module.</h2>
+<div class="three">
+<div class="card"><div class="n">1</div><h3>Open and glow</h3><p>Lift the lid and the LED ring around the mirror comes on. Tap to switch between warm, cool and natural light, then dim it.</p></div>
+<div class="card"><div class="n">2</div><h3>Fill it your way</h3><p>Adjustable compartments hold brushes, lipsticks, a palette, skincare or a grooming kit. Move the dividers to fit what you carry.</p></div>
+<div class="card"><div class="n">3</div><h3>Add a module</h3><p>Slide a nail lamp or a UV sterilizer into the bay. Swap them when your day changes. Status lights show which one is active.</p></div>
+</div>
+</section>
+
+<style>
+.mod{background:var(--bg2);border-block:1px solid var(--line)}
+.tabs{display:flex;gap:10px;margin:34px 0 26px;flex-wrap:wrap}
+.tab{font:inherit;font-weight:600;color:var(--ink);background:transparent;border:1px solid var(--line);padding:11px 20px;border-radius:999px;cursor:pointer}
+.tab[aria-selected="true"]{background:var(--bulb);color:#790B13;border-color:var(--bulb)}
+.mgrid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.mgrid ul{padding-left:20px;color:var(--mute);margin:18px 0 0}
+.mgrid li{margin:8px 0}
+.mgrid h3{font-size:34px}
+.note{margin-top:20px;font-size:14px;color:var(--rose)}
+.mgrid img{border-radius:18px;border:1px solid var(--line)}
+@media (max-width:800px){.mgrid{grid-template-columns:1fr}}
+</style>
+<section class="mod" id="modules"><div class="wrap sec">
+<div class="eyebrow">Swap-in modules</div>
+<h2>One bay, two jobs.</h2>
+<div class="tabs" role="tablist" aria-label="Modules">
+<button class="tab" role="tab" id="t-nail" aria-selected="true" aria-controls="panel" data-m="nail">Nail lamp</button>
+<button class="tab" role="tab" id="t-uvc" aria-selected="false" aria-controls="panel" data-m="uvc">UV sterilizer</button>
+</div>
+<div class="mgrid" id="panel" role="tabpanel" aria-labelledby="t-nail">
+<div><h3 id="mt">Cure gel nails anywhere</h3><p class="lede" id="md" style="margin-top:12px">A compact UV-A / LED lamp that cures gel polish, so a manicure does not need a salon visit or a desk at home.</p>
+<ul id="ml"><li>Fits the module bay in seconds</li><li>Skin-safe lamp design</li><li>Pairs with the lighted mirror for even polish</li></ul>
+<p class="note" id="mn">Concept. Final lamp power and timer to be set after testing.</p></div>
+<img id="mi" src="r-nail.webp" alt="Pink GlowCase with the nail lamp module in the bay" width="1200" height="931">
+</div>
+</div></section>
+
+<style>
+.look{display:grid;grid-template-columns:1.1fr 1fr;gap:44px;align-items:center;margin-top:36px}
+.chips{display:flex;gap:10px;flex-wrap:wrap;margin-top:34px}
+.chip{font:inherit;font-weight:600;color:var(--ink);background:var(--bg2);border:1px solid var(--line);padding:11px 18px;border-radius:12px;cursor:pointer;display:flex;align-items:center;gap:10px}
+.chip i{width:14px;height:14px;border-radius:50%;display:block;border:1px solid #fff4}
+.chip[aria-pressed="true"]{border-color:var(--bulb);box-shadow:0 0 0 1px var(--bulb) inset}
+.look h3{font-size:36px}
+.look .meta{display:grid;grid-template-columns:auto 1fr;gap:6px 18px;margin-top:20px;font-size:16px}
+.look dt{color:var(--rose)}.look dd{margin:0;color:var(--mute)}
+.lookimg{padding:14px;border-radius:24px;background:radial-gradient(circle,var(--bulb) 3px,transparent 3.8px) 0 0/24px 24px}
+.lookimg img{border-radius:12px;width:100%;aspect-ratio:4/3.1;object-fit:cover;background:#eee}
+@media (max-width:800px){.look{grid-template-columns:1fr}}
+</style>
+<section class="wrap sec" id="looks">
+<div class="eyebrow">Pick a look</div>
+<h2>Choose the case that sounds like you.</h2>
+<div class="chips" role="group" aria-label="Looks">
+<button class="chip" aria-pressed="true" data-l="0"><i style="background:#d4537e"></i>Regency rose</button>
+<button class="chip" aria-pressed="false" data-l="1"><i style="background:#222"></i>Matte black</button>
+<button class="chip" aria-pressed="false" data-l="2"><i style="background:#ece8dc"></i>Minimalist cream</button>
+</div>
+<div class="look">
+<div class="lookimg"><div id="look3d" style="position:relative;border-radius:12px;overflow:hidden;background:#f6e9ee"><img id="li" src="r-nail.webp" alt="Regency rose GlowCase with nail lamp module" width="900" height="698"></div></div>
+<div><h3 id="lt">Regency rose</h3><p class="lede" id="ld" style="margin-top:10px">Blush and gold, in the spirit of a Regency dressing table. Soft, romantic and made to be seen.</p>
+<dl class="meta"><dt>Module</dt><dd id="lm">Nail lamp</dd><dt>Best for</dt><dd id="lb">Gel nails, makeup and festive occasions</dd><dt>Finish</dt><dd id="lf">Gloss pink with gold trim</dd><dt>Price</dt><dd>₹4,999 concept price</dd></dl></div>
+</div>
+</section>
+
+<style>
+.themes{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:40px}
+.theme{margin:0}
+.theme img{border-radius:16px;border:1px solid var(--line)}
+.theme figcaption{margin-top:12px}
+.theme b{font-family:var(--display);font-size:22px;font-weight:500;display:block}
+.theme span{color:var(--mute);font-size:15px}
+@media (max-width:800px){.themes{grid-template-columns:1fr}}
+</style>
+<section class="wrap sec" id="themes" style="padding-top:0">
+<div class="eyebrow">Themes</div>
+<h2>Closed, it looks like yours.</h2>
+<p class="lede">The shell comes in designs for different tastes, including patterns drawn from Victorian and Sangam-era Indian style, and quiet options for men.</p>
+<div class="themes">
+<figure class="theme"><img src="p3.webp" alt="Victorian burgundy and gold GlowCase, closed" width="900" height="698" loading="lazy"><figcaption><b>Victorian</b><span>Burgundy with gold scrollwork</span></figcaption></figure>
+<figure class="theme"><img src="p4.webp" alt="Sangam red and gold GlowCase, closed" width="900" height="698" loading="lazy"><figcaption><b>Sangam</b><span>Temple red with gold borders and motifs</span></figcaption></figure>
+<figure class="theme"><img src="p5.webp" alt="Minimalist cream GlowCase, closed" width="900" height="698" loading="lazy"><figcaption><b>Minimalist</b><span>Clean cream with one dark line</span></figcaption></figure>
+</div>
+</section>
+
+<style>
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:40px}.duo figure{margin:0}.duo img{border-radius:16px;border:1px solid var(--line);width:100%}.duo figcaption{margin-top:12px;color:var(--mute);font-size:15px}.duo figcaption b{font-family:var(--display);font-size:22px;font-weight:500;color:var(--ink);display:block}.mprice{display:flex;align-items:baseline;gap:12px;margin-top:26px}.mprice b{font-size:36px;font-weight:600;color:var(--bulb);line-height:1}.mprice span{color:var(--mute);font-size:14px}@media (max-width:700px){.duo{grid-template-columns:1fr}}
+</style>
+<section class="wrap sec" id="men" style="padding-top:0">
+<div class="eyebrow">For men</div>
+<h2>Quiet, sturdy, ready for a grooming kit.</h2>
+<p class="lede">A clean cream case with a gold clasp. Open it and the lit mirror, compartments for razors and skincare, and the UV sterilizer for trimmers and tools are all in one place.</p>
+<div class="duo">
+<figure><img src="m-closed.webp" alt="Cream GlowCase with a gold clasp, closed on a marble counter" width="765" height="508" loading="lazy"><figcaption><b>Closed</b>Soft cream with a gold clasp</figcaption></figure>
+<figure><img src="m-open.webp" alt="Open cream GlowCase with a lit mirror, compartments and a glowing UV sterilizer module" width="765" height="508" loading="lazy"><figcaption><b>Open</b>Lit mirror, compartments and UV sterilizer</figcaption></figure>
+</div>
+<div class="mprice"><b>₹4,999</b><span>Concept price</span></div>
+<h3 style="font-size:30px;margin-top:56px">Spider-Man edition</h3>
+<p class="lede" style="margin-top:10px">A themed edition of the men's case with a red and black shell and web artwork on the lid.</p>
+<div class="duo">
+<figure><img src="s-closed.webp" alt="Red and black Spider-Man themed GlowCase, closed" width="765" height="508" loading="lazy"><figcaption><b>Closed</b>Red and black shell with lid artwork</figcaption></figure>
+<figure><img src="s-open.webp" alt="Open Spider-Man themed GlowCase with a lit mirror, compartments and a glowing UV sterilizer module" width="765" height="508" loading="lazy"><figcaption><b>Open</b>Same lit mirror, compartments and UV sterilizer</figcaption></figure>
+</div>
+<div class="mprice"><b>₹5,499</b><span>Concept price</span></div>
+<p class="lede" style="margin-top:14px;font-size:13px">Class presentation concept only. Spider-Man and Marvel are trademarks of their owners. This product is not licensed, sold or affiliated with them.</p>
+</section>
+<style>
+.for{background:var(--bg2);border-block:1px solid var(--line)}
+.four{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:38px}
+.four .card{padding:22px}.four h3{font-size:22px;margin:0 0 8px}
+@media (max-width:900px){.four{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:520px){.four{grid-template-columns:1fr}}
+</style>
+<section class="for" id="for"><div class="wrap sec">
+<div class="eyebrow">Who it's for</div>
+<h2>Anyone who grooms away from home.</h2>
+<div class="four">
+<div class="card"><h3>Glow students</h3><p>Hostel life and quick touch-ups. Good light when the room has none.</p></div>
+<div class="card"><h3>Busy professionals</h3><p>Fresh before a meeting, with tools kept clean in the bag.</p></div>
+<div class="card"><h3>Travellers and creators</h3><p>Portable light for trips and reels, plus nails and sterilising on the road.</p></div>
+<div class="card"><h3>Groomed men</h3><p>A matte, minimal case for a grooming kit that finally has a place.</p></div>
+</div>
+</div></section>
+
+<style>
+.fine{padding:56px 0 70px;color:var(--mute);font-size:14px}
+.fine h3{font-size:22px;color:var(--ink);margin-bottom:10px}
+.fine p{margin-top:8px}
+footer{border-top:1px solid var(--line);padding:26px 0 40px;font-size:14px;color:var(--mute)}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+</style>
+<section class="wrap fine">
+<h3>About this page</h3>
+<p>GlowCase is a student marketing project and is not on sale. All pictures are concept renders. Specifications and safety features, including UV-C shut-off and the rechargeable battery, are proposals that need engineering validation and testing. The ₹4,999 price is a proposed concept price.</p>
+</section>
+</main>
+<footer><div class="wrap"><span>GlowCase. Light. Carry. Care.</span><a href="#top">Back to top</a></div></footer>
+
+<script>
+(function(){
+var st=document.getElementById('stage'),cs=document.getElementById('pcase'),tp=document.getElementById('tp'),tk=document.getElementById('tk'),th=document.getElementById('thread'),raf=0;
+function rest(){cs.style.transform='';th.style.opacity='0'}
+function pull(){
+ if(matchMedia('(prefers-reduced-motion:reduce)').matches){rest();return}
+ cancelAnimationFrame(raf);th.style.opacity='1';
+ var D=1500,F=500,t0=performance.now(),start=window.innerWidth*0.6;
+ function back(t){var c=1.4;return 1+(c+1)*Math.pow(t-1,3)+c*Math.pow(t-1,2)}
+ function f(now){
+  var t=Math.min((now-t0)/D,1),p=back(t),off=(1-p)*start,r=st.getBoundingClientRect();
+  cs.style.transform='translateX('+off+'px) rotate('+((1-p)*7)+'deg)';
+  var ax=window.innerWidth-r.left+80,ay=r.height*0.08,ex=r.width+off-4,ey=r.height*0.5,sag=Math.max(0,1-t)*90;
+  tp.setAttribute('d','M'+ax+' '+ay+' Q'+((ax+ex)/2)+' '+((ay+ey)/2+sag)+' '+ex+' '+ey);
+  tk.setAttribute('cx',ex);tk.setAttribute('cy',ey);
+  if(t<1){raf=requestAnimationFrame(f)}else{th.style.transition='opacity .5s';th.style.opacity='0';setTimeout(function(){th.style.transition=''},600);cs.style.transform=''}
+ }
+ raf=requestAnimationFrame(f);
+}
+th.style.opacity='0';
+var rb=document.getElementById('replay');if(rb)rb.addEventListener('click',pull);
+if(document.readyState==='complete')pull();else window.addEventListener('load',pull);
+var M={nail:{t:'Cure gel nails anywhere',d:'A compact UV-A / LED lamp that cures gel polish, so a manicure does not need a salon visit or a desk at home.',l:['Fits the module bay in seconds','Skin-safe lamp design','Pairs with the lighted mirror for even polish'],n:'Concept. Final lamp power and timer to be set after testing.',i:'r-nail.webp',a:'Pink GlowCase with the nail lamp module in the bay'},
+uvc:{t:'Clean tools between uses',d:'A UV-C sterilizer for brushes, tweezers and small grooming tools. It is enclosed and switches itself off when opened.',l:['Enclosed chamber, never exposed','Auto switch-off when the lid opens','Keeps shared and travel tools cleaner'],n:'Concept. UV-C needs an interlock and safety testing before any real product.',i:'r-uvc.webp',a:'Pink GlowCase with the UV sterilizer module holding nail clippers'}};
+document.querySelectorAll('.tab').forEach(function(b){b.addEventListener('click',function(){
+ var m=M[b.dataset.m];
+ document.querySelectorAll('.tab').forEach(function(x){x.setAttribute('aria-selected',x===b?'true':'false')});
+ document.getElementById('panel').setAttribute('aria-labelledby',b.id);
+ document.getElementById('mt').textContent=m.t;document.getElementById('md').textContent=m.d;
+ document.getElementById('ml').innerHTML=m.l.map(function(s){return '<li>'+s+'</li>'}).join('');
+ document.getElementById('mn').textContent=m.n;
+ var im=document.getElementById('mi');im.src=m.i;im.alt=m.a;
+});});
+var L=[{t:'Regency rose',d:'Blush and gold, in the spirit of a Regency dressing table. Soft, romantic and made to be seen.',m:'Nail lamp',b:'Gel nails, makeup and festive occasions',f:'Gloss pink with gold trim',i:'r-nail.webp',a:'Regency rose GlowCase with nail lamp module'},
+{t:'Matte black',d:'A rugged, quiet shell for a grooming kit. Dark, tough and easy to wipe clean.',m:'UV sterilizer',b:'Men’s grooming, razors, trimmers and tools',f:'Matte black with steel-grey trim',i:'p2.webp',a:'Matte black GlowCase with UV sterilizer module'},
+{t:'Minimalist cream',d:'Clean lines and no fuss. A neutral case that fits any bag and any style.',m:'UV sterilizer',b:'Everyday carry, work and travel',f:'Soft cream with one dark line',i:'p7.webp',a:'Minimalist cream GlowCase with UV sterilizer module'}];
+document.querySelectorAll('.chip').forEach(function(b){b.addEventListener('click',function(){
+ var o=L[+b.dataset.l];if(window.look3d){look3d.shell(['rose','black','cream'][+b.dataset.l]);look3d.module(['nail','uvc','uvc'][+b.dataset.l])}
+ document.querySelectorAll('.chip').forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false')});
+ document.getElementById('lt').textContent=o.t;document.getElementById('ld').textContent=o.d;document.getElementById('lm').textContent=o.m;document.getElementById('lb').textContent=o.b;document.getElementById('lf').textContent=o.f;
+ var im=document.getElementById('li');im.src=o.i;im.alt=o.a;
+});});
+})();
+</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+<script src="glow3d.js"></script>
+</body>
+</html>
